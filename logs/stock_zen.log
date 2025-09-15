@@ -1,0 +1,123 @@
+2025-09-15 16:44:19 | INFO     | __main__:main:145 - Stock-Zen 启动 - 模式: test
+2025-09-15 16:44:19 | INFO     | __main__:test_system:126 - 开始系统测试...
+2025-09-15 16:44:19 | INFO     | tests.test_basic:run_basic_tests:143 - 开始运行基础功能测试...
+2025-09-15 16:44:19 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 配置测试...
+2025-09-15 16:44:19 | INFO     | tests.test_basic:test_config:17 - ✓ 配置测试通过
+2025-09-15 16:44:19 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 数据库连接测试...
+2025-09-15 16:44:20 | ERROR    | tests.test_basic:test_database_connection:32 - ✗ 数据库连接测试失败: The `__modify_schema__` method is not supported in Pydantic v2. Use `__get_pydantic_json_schema__` instead in class `PyObjectId`.
+
+For further information visit https://errors.pydantic.dev/2.11/u/custom-json-schema
+2025-09-15 16:44:20 | ERROR    | tests.test_basic:run_basic_tests:162 - 数据库连接测试 失败
+2025-09-15 16:44:20 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 数据模型测试...
+2025-09-15 16:44:20 | ERROR    | tests.test_basic:test_data_models:58 - ✗ 数据模型测试失败: The `__modify_schema__` method is not supported in Pydantic v2. Use `__get_pydantic_json_schema__` instead in class `PyObjectId`.
+
+For further information visit https://errors.pydantic.dev/2.11/u/custom-json-schema
+2025-09-15 16:44:20 | ERROR    | tests.test_basic:run_basic_tests:162 - 数据模型测试 失败
+2025-09-15 16:44:20 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 策略框架测试...
+2025-09-15 16:44:28 | INFO     | strategies.base:__init__:151 - 策略管理器初始化完成
+2025-09-15 16:44:28 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:44:28 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:44:28 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:44:28 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:44:28 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:44:28 | INFO     | tests.test_basic:test_strategies:77 - ✓ 策略框架测试通过
+2025-09-15 16:44:28 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 数据采集器测试...
+2025-09-15 16:44:30 | ERROR    | tests.test_basic:test_data_collector:97 - ✗ 数据采集器测试失败: The `__modify_schema__` method is not supported in Pydantic v2. Use `__get_pydantic_json_schema__` instead in class `PyObjectId`.
+
+For further information visit https://errors.pydantic.dev/2.11/u/custom-json-schema
+2025-09-15 16:44:30 | ERROR    | tests.test_basic:run_basic_tests:162 - 数据采集器测试 失败
+2025-09-15 16:44:30 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 策略分析测试...
+2025-09-15 16:44:30 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:44:30 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:44:30 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:44:30 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:44:30 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:44:30 | INFO     | strategies.trend_analysis:analyze:77 - 趋势分析完成，评分: 84.89049063412118
+2025-09-15 16:44:30 | INFO     | tests.test_basic:test_strategy_analysis:135 - ✓ 策略分析测试通过
+2025-09-15 16:44:30 | INFO     | tests.test_basic:run_basic_tests:164 - 测试完成: 3/6 通过
+2025-09-15 16:44:30 | WARNING  | tests.test_basic:run_basic_tests:170 - ⚠️  3 个测试失败
+2025-09-15 16:44:30 | INFO     | __main__:test_system:128 - 系统测试完成
+2025-09-15 16:45:37 | INFO     | __main__:main:145 - Stock-Zen 启动 - 模式: test
+2025-09-15 16:45:37 | INFO     | __main__:test_system:126 - 开始系统测试...
+2025-09-15 16:45:37 | INFO     | tests.test_basic:run_basic_tests:143 - 开始运行基础功能测试...
+2025-09-15 16:45:37 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 配置测试...
+2025-09-15 16:45:37 | INFO     | tests.test_basic:test_config:17 - ✓ 配置测试通过
+2025-09-15 16:45:37 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 数据库连接测试...
+2025-09-15 16:46:07 | ERROR    | data.database:connect:33 - 连接MongoDB失败: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 68c7d23186b3f98424dac1b4, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-09-15 16:46:07 | ERROR    | tests.test_basic:test_database_connection:32 - ✗ 数据库连接测试失败: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 68c7d23186b3f98424dac1b4, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-09-15 16:46:07 | ERROR    | tests.test_basic:run_basic_tests:162 - 数据库连接测试 失败
+2025-09-15 16:46:07 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 数据模型测试...
+2025-09-15 16:46:07 | INFO     | tests.test_basic:test_data_models:55 - ✓ 数据模型测试通过
+2025-09-15 16:46:07 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 策略框架测试...
+2025-09-15 16:46:08 | INFO     | strategies.base:__init__:151 - 策略管理器初始化完成
+2025-09-15 16:46:08 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:46:08 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:46:08 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:46:08 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:46:08 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:46:08 | INFO     | tests.test_basic:test_strategies:77 - ✓ 策略框架测试通过
+2025-09-15 16:46:08 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 数据采集器测试...
+2025-09-15 16:46:38 | ERROR    | data.database:connect:33 - 连接MongoDB失败: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 68c7d25086b3f98424dac1b6, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-09-15 16:46:38 | ERROR    | tests.test_basic:test_data_collector:97 - ✗ 数据采集器测试失败: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 68c7d25086b3f98424dac1b6, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-09-15 16:46:38 | ERROR    | tests.test_basic:run_basic_tests:162 - 数据采集器测试 失败
+2025-09-15 16:46:38 | INFO     | tests.test_basic:run_basic_tests:158 - 运行 策略分析测试...
+2025-09-15 16:46:38 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:46:38 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:46:38 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:46:38 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:46:38 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:46:38 | INFO     | strategies.trend_analysis:analyze:77 - 趋势分析完成，评分: 84.89049063412118
+2025-09-15 16:46:38 | INFO     | tests.test_basic:test_strategy_analysis:135 - ✓ 策略分析测试通过
+2025-09-15 16:46:38 | INFO     | tests.test_basic:run_basic_tests:164 - 测试完成: 4/6 通过
+2025-09-15 16:46:38 | WARNING  | tests.test_basic:run_basic_tests:170 - ⚠️  2 个测试失败
+2025-09-15 16:46:38 | INFO     | __main__:test_system:128 - 系统测试完成
+2025-09-15 16:47:08 | INFO     | __main__:main:145 - Stock-Zen 启动 - 模式: analyze
+2025-09-15 16:47:38 | ERROR    | data.database:connect:33 - 连接MongoDB失败: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 68c7d28c8a92f043a1142e11, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-09-15 16:47:38 | ERROR    | __main__:analyze_stock:119 - 股票分析失败: localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 68c7d28c8a92f043a1142e11, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 61] Connection refused (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-09-15 16:48:43 | INFO     | strategies.base:__init__:151 - 策略管理器初始化完成
+2025-09-15 16:48:43 | INFO     | __main__:demo_strategy_analysis:59 - === Stock-Zen 策略分析演示 ===
+2025-09-15 16:48:43 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:48:43 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:48:43 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:48:43 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:48:43 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:48:43 | INFO     | __main__:create_demo_data:15 - 创建演示股票数据...
+2025-09-15 16:48:43 | INFO     | __main__:create_demo_data:54 - 创建了 30 天的演示数据
+2025-09-15 16:48:43 | INFO     | __main__:demo_strategy_analysis:69 - 数据时间范围: 2025-08-16 到 2025-09-14
+2025-09-15 16:48:43 | INFO     | __main__:demo_strategy_analysis:70 - 价格范围: 9.90 - 229.56
+2025-09-15 16:48:43 | INFO     | __main__:demo_strategy_analysis:71 - 总涨幅: 2218.79%
+2025-09-15 16:48:43 | INFO     | strategies.trend_analysis:analyze:77 - 趋势分析完成，评分: 88.76883175744491
+2025-09-15 16:48:43 | INFO     | strategies.momentum_strategy:analyze:66 - 动量分析完成，评分: 77.27003310489124
+2025-09-15 16:48:43 | ERROR    | strategies.value_growth:analyze:83 - 价值成长分析失败: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2025-09-15 16:48:43 | ERROR    | strategies.base:analyze_stock:190 - 策略 value_growth 分析失败: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2025-09-15 16:49:11 | INFO     | strategies.base:__init__:151 - 策略管理器初始化完成
+2025-09-15 16:49:11 | INFO     | __main__:demo_strategy_analysis:59 - === Stock-Zen 策略分析演示 ===
+2025-09-15 16:49:11 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:49:11 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:49:11 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:49:11 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:49:11 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:49:11 | INFO     | __main__:create_demo_data:15 - 创建演示股票数据...
+2025-09-15 16:49:11 | INFO     | __main__:create_demo_data:54 - 创建了 30 天的演示数据
+2025-09-15 16:49:11 | INFO     | __main__:demo_strategy_analysis:69 - 数据时间范围: 2025-08-16 到 2025-09-14
+2025-09-15 16:49:11 | INFO     | __main__:demo_strategy_analysis:70 - 价格范围: 9.90 - 229.56
+2025-09-15 16:49:11 | INFO     | __main__:demo_strategy_analysis:71 - 总涨幅: 2218.79%
+2025-09-15 16:49:11 | INFO     | strategies.trend_analysis:analyze:77 - 趋势分析完成，评分: 88.76883175744491
+2025-09-15 16:49:11 | INFO     | strategies.momentum_strategy:analyze:66 - 动量分析完成，评分: 77.27003310489124
+2025-09-15 16:49:11 | ERROR    | strategies.value_growth:analyze:83 - 价值成长分析失败: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2025-09-15 16:49:11 | ERROR    | strategies.base:analyze_stock:190 - 策略 value_growth 分析失败: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2025-09-15 16:49:47 | INFO     | strategies.base:__init__:151 - 策略管理器初始化完成
+2025-09-15 16:49:47 | INFO     | __main__:demo_strategy_analysis:59 - === Stock-Zen 策略分析演示 ===
+2025-09-15 16:49:47 | INFO     | strategies.base:register_strategy:156 - 注册策略: trend_analysis
+2025-09-15 16:49:47 | INFO     | strategies.base:register_strategy:156 - 注册策略: momentum_strategy
+2025-09-15 16:49:47 | INFO     | strategies.base:register_strategy:156 - 注册策略: value_growth
+2025-09-15 16:49:47 | INFO     | strategies.strategy_loader:load_all_strategies:25 - 成功加载 3 个策略
+2025-09-15 16:49:47 | INFO     | strategies.strategy_loader:load_all_strategies:26 - 已加载策略: trend_analysis, momentum_strategy, value_growth
+2025-09-15 16:49:47 | INFO     | __main__:create_demo_data:15 - 创建演示股票数据...
+2025-09-15 16:49:47 | INFO     | __main__:create_demo_data:54 - 创建了 30 天的演示数据
+2025-09-15 16:49:47 | INFO     | __main__:demo_strategy_analysis:69 - 数据时间范围: 2025-08-16 到 2025-09-14
+2025-09-15 16:49:47 | INFO     | __main__:demo_strategy_analysis:70 - 价格范围: 9.90 - 229.56
+2025-09-15 16:49:47 | INFO     | __main__:demo_strategy_analysis:71 - 总涨幅: 2218.79%
+2025-09-15 16:49:47 | INFO     | strategies.trend_analysis:analyze:77 - 趋势分析完成，评分: 88.76883175744491
+2025-09-15 16:49:47 | INFO     | strategies.momentum_strategy:analyze:66 - 动量分析完成，评分: 77.27003310489124
+2025-09-15 16:49:47 | INFO     | strategies.value_growth:analyze:80 - 价值成长分析完成，评分: 78.75
